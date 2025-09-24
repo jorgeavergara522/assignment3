@@ -1,6 +1,13 @@
 # 📦 Project Setup
 
 ---
+## Run the calculator (REPL)
+python -m app.calculator
+
+## Run tests with coverage (enforced to 100% via pytest.ini)
+python -m pytest
+
+
 
 # 🧩 1. Install Homebrew (Mac Only)
 
